@@ -1,0 +1,159 @@
+body{
+    font-family:"plusjakarta Sans",sans-serif !important;
+    display:flex;
+    flex-direction:column;
+    min-height: 100vh;
+}
+.container{
+    flex:1;
+}
+.navbar{
+    height:5rem;
+    background-color:white;
+}
+
+
+.fa-compass{
+    color:#fe424d ;
+    font-size:2rem;
+}
+
+
+.nav-link{
+    color:#222222 ;
+}
+
+footer {
+  display: flex;
+  flex-direction: column; /* Arranges items vertically */
+  align-items: center;    /* Centers them horizontally */
+  gap: 8px;               /* Adds spacing between items */
+  text-align: center;
+  height:8rem;
+    background-color:#ebebeb;
+}
+
+
+footer {
+    background-color: #ebebeb;
+    text-align: center;
+    padding: 1rem 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ICONS */
+footer .icons {
+    margin-bottom: 0.3rem;
+}
+
+footer .icons a {
+    color: #000;
+    font-size: 1.3rem;
+    margin: 0 0.5rem;
+    text-decoration: none;
+}
+
+footer .icons a:hover {
+    color: #fe424d; /* optional hover color */
+}
+
+/* PRIVACY TERMS LINK */
+footer > a {
+    color: #000;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+footer > a:hover {
+    text-decoration: none; /* no underline */
+}
+
+/* COPYRIGHT TEXT */
+footer p {
+    color: #000;
+    font-size: 0.85rem;
+    margin-top: 0.2rem;
+}
+/* Force footer icons to be black */
+footer .icons a,
+footer .icons i {
+    color: #000 !important;
+    text-decoration: none !important;
+}
+
+/* Optional hover effect */
+footer .icons a:hover i {
+    color: #fe424d !important;
+}
+   
+/* --- FINAL FOOTER ICON COLOR FIX --- */
+footer .icons a,
+footer .icons a:visited,
+footer .icons i {
+    color: black !important;
+    text-decoration: none !important;
+}
+
+/* Optional hover (remove this part if you don’t want color change) */
+footer .icons a:hover i {
+    color: #fe424d !important;
+}
+
+/* Make sure the "Privacy Terms" text stays black too */
+footer a {
+    color: black !important;
+    text-decoration: none !important;
+}
+
+footer a:hover {
+    text-decoration: none !important;
+}
+/*cards*/
+.listing-card{
+    border:none !important;
+    margin-bottom:2rem;
+}
+
+.card-img-top{
+    border-radius:1rem !important;
+    width:100% !important;
+    object-fit:cover !important;
+}
+.card-body{
+    padding:0 !important;
+}
+.card-text p{
+    font-weight:400;
+}
+.listing-link{
+    text-decoration: none;
+}
+/*card effect*/
+.card-img-overlay{
+    opacity:0;
+}
+.card-img-overlay:hover{
+    opacity:0.2;
+    background-color: white;
+}
+/*New page*/
+.add-btn{
+    background-color: #fe424d !important;
+    border:none !important;
+}
+/*Editpage*/
+.edit-btn{
+    background-color: #fe424d !important;
+    border:none !important;
+}
+/*show page*/
+.show-img{
+    height:30vh;
+}
+.btns{
+    display:flex;
+}
+.show-card{
+    padding-left: 0;
+    padding-right:0;
+}
